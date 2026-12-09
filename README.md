@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/kpnaseef2/leetcode/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/kpnaseef2/leetcode/tree/master/0068-text-justification) |
 | [0088-merge-sorted-array](https://github.com/kpnaseef2/leetcode/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/kpnaseef2/leetcode/tree/master/0136-single-number) |
 | [0179-largest-number](https://github.com/kpnaseef2/leetcode/tree/master/0179-largest-number) |
 | [0219-contains-duplicate-ii](https://github.com/kpnaseef2/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/kpnaseef2/leetcode/tree/master/0283-move-zeroes) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/kpnaseef2/leetcode/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/kpnaseef2/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/kpnaseef2/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/kpnaseef2/leetcode/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/kpnaseef2/leetcode/tree/master/0645-set-mismatch) |
