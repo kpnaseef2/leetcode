@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/kpnaseef2/leetcode/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/kpnaseef2/leetcode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/kpnaseef2/leetcode/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/kpnaseef2/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/kpnaseef2/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/kpnaseef2/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/kpnaseef2/leetcode/tree/master/0069-sqrtx) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kpnaseef2/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/kpnaseef2/leetcode/tree/master/0010-regular-expression-matching) |
+| [0062-unique-paths](https://github.com/kpnaseef2/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/kpnaseef2/leetcode/tree/master/0070-climbing-stairs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kpnaseef2/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
@@ -251,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kpnaseef2/leetcode/tree/master/0005-longest-palindromic-substring) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/kpnaseef2/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
