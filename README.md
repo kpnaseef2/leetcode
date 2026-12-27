@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/kpnaseef2/leetcode/tree/master/0179-largest-number) |
 | [1021-remove-outermost-parentheses](https://github.com/kpnaseef2/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/kpnaseef2/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/kpnaseef2/leetcode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/kpnaseef2/leetcode/tree/master/0342-power-of-four) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/kpnaseef2/leetcode/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/kpnaseef2/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/kpnaseef2/leetcode/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/kpnaseef2/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/kpnaseef2/leetcode/tree/master/0068-text-justification) |
 | [3842-toggle-light-bulbs](https://github.com/kpnaseef2/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/kpnaseef2/leetcode/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
