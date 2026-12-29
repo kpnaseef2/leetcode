@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/kpnaseef2/leetcode/tree/master/0035-search-insert-position) |
 | [0040-combination-sum-ii](https://github.com/kpnaseef2/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/kpnaseef2/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/kpnaseef2/leetcode/tree/master/0047-permutations-ii) |
 | [0066-plus-one](https://github.com/kpnaseef2/leetcode/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/kpnaseef2/leetcode/tree/master/0068-text-justification) |
 | [0088-merge-sorted-array](https://github.com/kpnaseef2/leetcode/tree/master/0088-merge-sorted-array) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/kpnaseef2/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/kpnaseef2/leetcode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/kpnaseef2/leetcode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/kpnaseef2/leetcode/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/kpnaseef2/leetcode/tree/master/0179-largest-number) |
 | [0645-set-mismatch](https://github.com/kpnaseef2/leetcode/tree/master/0645-set-mismatch) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/kpnaseef2/leetcode/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/kpnaseef2/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/kpnaseef2/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/kpnaseef2/leetcode/tree/master/0047-permutations-ii) |
 ## Manacher
 |  |
 | ------- |
