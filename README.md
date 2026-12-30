@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/kpnaseef2/leetcode/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/kpnaseef2/leetcode/tree/master/0068-text-justification) |
 | [0088-merge-sorted-array](https://github.com/kpnaseef2/leetcode/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/kpnaseef2/leetcode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/kpnaseef2/leetcode/tree/master/0136-single-number) |
 | [0179-largest-number](https://github.com/kpnaseef2/leetcode/tree/master/0179-largest-number) |
 | [0219-contains-duplicate-ii](https://github.com/kpnaseef2/leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/kpnaseef2/leetcode/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/kpnaseef2/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/kpnaseef2/leetcode/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/kpnaseef2/leetcode/tree/master/0118-pascals-triangle) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kpnaseef2/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
 |  |
