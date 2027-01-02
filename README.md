@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/kpnaseef2/leetcode/tree/master/0068-text-justification) |
 | [0179-largest-number](https://github.com/kpnaseef2/leetcode/tree/master/0179-largest-number) |
 | [1021-remove-outermost-parentheses](https://github.com/kpnaseef2/leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kpnaseef2/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/kpnaseef2/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3894-traffic-signal-color](https://github.com/kpnaseef2/leetcode/tree/master/3894-traffic-signal-color) |
 ## String Matching
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kpnaseef2/leetcode/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/kpnaseef2/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0645-set-mismatch](https://github.com/kpnaseef2/leetcode/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kpnaseef2/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2363-merge-similar-items](https://github.com/kpnaseef2/leetcode/tree/master/2363-merge-similar-items) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/kpnaseef2/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3842-toggle-light-bulbs](https://github.com/kpnaseef2/leetcode/tree/master/3842-toggle-light-bulbs) |
